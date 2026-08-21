@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="./images/app-icon.png" width="112" alt="NutriRoot app icon" />
+  <img src="app-icon.png" width="112" alt="NutriRoot app icon" />
   <br />
-  <img src="./images/nutriroot-wordmark.png" width="440" alt="NutriRoot" />
+  <img src="nutriroot-wordmark.png" width="440" alt="NutriRoot" />
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
   <code>FastAPI</code>
 </p>
 
-![NutriRoot botanical hero](./images/nutriroot-hero.png)
+![NutriRoot botanical hero](nutriroot-hero.png)
 
 > **Portfolio case study:** The production source repository is private. This
 > public repository contains a technical overview and approved visual assets—no
@@ -109,10 +109,10 @@ controls and trust boundaries intentionally designed into the system.
 <table>
   <tr>
     <td width="50%">
-      <img src="./images/food-discovery.jpg" alt="NutriRoot whole-food botanical artwork" />
+      <img src="food-discovery.jpg" alt="NutriRoot whole-food botanical artwork" />
     </td>
     <td width="50%">
-      <img src="./images/growth-illustration.jpg" alt="NutriRoot growth and roots artwork" />
+      <img src="growth-illustration.jpg" alt="NutriRoot growth and roots artwork" />
     </td>
   </tr>
   <tr>
@@ -122,15 +122,15 @@ controls and trust boundaries intentionally designed into the system.
 </table>
 
 <!--
-Add genuine, demo-data-only screenshots to images/screenshots/ and then uncomment:
+Add genuine, demo-data-only screenshots to my repo and then uncomment:
 
 ## Product walkthrough
 
 <p align="center">
-  <img src="./images/screenshots/daily-overview.png" width="23%" alt="Daily nutrition overview" />
-  <img src="./images/screenshots/diary.png" width="23%" alt="Food diary" />
-  <img src="./images/screenshots/food-discovery.png" width="23%" alt="Food discovery" />
-  <img src="./images/screenshots/goals.png" width="23%" alt="Nutrition goals" />
+  <img src="daily-overview.png" width="23%" alt="Daily nutrition overview" />
+  <img src="diary.png" width="23%" alt="Food diary" />
+  <img src="food-discovery.png" width="23%" alt="Food discovery" />
+  <img src="goals.png" width="23%" alt="Nutrition goals" />
 </p>
 -->
 
