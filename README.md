@@ -146,3 +146,9 @@ The public case study is intentionally separated from the production repository
 to protect product IP, deployment details, and security-sensitive configuration.
 Technical decisions can be discussed in interviews, and a guided demonstration
 can be provided without distributing the full source tree.
+
+
+## Notice
+
+The use of generative AI tools were used in the creation of some images in this
+repository.
