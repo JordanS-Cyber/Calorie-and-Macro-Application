@@ -30,7 +30,7 @@ nutrients and goals, and feeds daily progress, streak, and adaptive calorie
 calculations.
 
 The product supports a local guest experience as well as authenticated accounts,
-allowing someone to begin tracking before deciding whether to register.
+allowing someone to begin tracking before deciding whether to register for retention.
 
 ## Product highlights
 
